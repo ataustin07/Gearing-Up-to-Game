@@ -1,0 +1,76 @@
+.container {
+    margin-top: 90px;
+}
+
+/* FORMATTING SITE LAYOUT */
+.index_siteTitle {
+    text-align: left;
+    font-size: 550%;
+    font-weight: bolder;
+    color: rgb(156,66,57);
+    margin: 0;
+    border-bottom: 5px solid rgb(187, 195, 144);
+}
+
+.index_GOTbox {
+    border: 5px solid rgb(156, 66, 57);
+    border-bottom-left-radius: 5%;
+    border-bottom-right-radius: 5%;
+    border-top: none;
+}
+
+/* FORMATTING + ANIMATING GOT HEADER */
+.index_GOT_intro p {
+    font-size: 250%;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.index_GOT_intro_name, a {
+    color: rgb(226, 204, 121);
+    text-align: center;
+}
+
+.index_GOT_intro_name{
+    animation: index_GOT_intro_name_anime 3s forwards;
+}
+
+@keyframes index_GOT_intro_name_anime {
+    0% {
+        font-size: 250%;
+    }
+
+    100% {
+        font-size: 325%;
+    }
+}
+
+/* STYLING OPINOIN BOX */
+.index_GOT_opinionBox img {
+    float: left;
+    width: 50%;
+    margin: 2%;
+}
+
+.index_GOT_opinion {
+    text-indent: 1.1em;
+    font-size: 1.8vw;
+}
+
+/* FORMATTING DESCRIPTION TABLE */
+table {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 2%;
+    font-size: 180%;
+}
+
+.index_GOT_dscrTb_genDt {
+    width: 30%
+}
+
+@media (max-width: 1300px) {
+    table {
+        font-size: 120%;
+    }
+}

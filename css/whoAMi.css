@@ -1,0 +1,58 @@
+/* POSITIONING AND STYLING CONTAINER */
+
+.container {
+    margin-top: 150px;
+}
+
+main {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+main a {
+    color: rgb(156, 66, 57);
+}
+
+main a:hover {
+    color: rgb(187, 195, 144);
+}
+
+/* FORMATTING + RESPONSIVE BOTTOM NAV LINKS */
+.whoAMi_navLinks {
+    display: grid;
+    grid-template-columns: repeat(3, 20%);
+    column-gap: 145px;
+    padding: 2%;
+    justify-content: center;
+}
+
+.whoAMi_navLinks p {
+    margin-top: 0;
+    font-size: 75%;
+}
+
+.whoAMi_navLinks img {
+    border: 5px solid rgb(156, 66, 57);
+    border-radius: 5%;
+    width: 100%;
+}
+
+.whoAMi_navLinks img:hover {
+    border: 5px solid rgb(187, 195, 144);
+    animation: whoAMi_navLinks_anime 2s infinite;
+}
+
+@keyframes whoAMi_navLinks_anime {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

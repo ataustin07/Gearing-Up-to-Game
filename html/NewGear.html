@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Gearing Up to Game </title>
+        <link href = "https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel = "stylesheet">
+        <link href = "../css/generalStyles.css" rel = "stylesheet">
+        <link href = "../css/newGear.css" rel = "stylesheet">
+    </head>
+
+    <body>
+        <div class="container">
+            <!-- CONSISTENT NAV BAR -->
+            <header>
+                <nav>
+                    <div class = "nav_siteLogo">
+                        <figure><a href = "../index.html" target = "_self"> 
+                            <img src = "../images/gear_icon.png" alt = "Gearing Up">
+                            <p> Gearing Up to Game </p>
+                        </a></figure>
+                    </div>
+
+                    <ul class = "nav_list">
+                        <li><a href = "WhoAmI.html"> Who Am I </a></li>
+                        <li><a href = "BoardGames.html"> Board Games </a></li>
+                        <li><a href = "CardGames.html"> Card Games </a></li>
+                        <li><a href = "BicycleCardGames.html"> Bicycle Card Games </a></li>
+                        <li><a href = "NewGear.html"> Add a New Gear </a></li>
+                    </ul>
+
+                    <div class = "nav_menu">
+                        <p class = "nav_menuTitle"> Get Geared Up </p>
+                        <ul class = "nav_menuList">
+                            <li><a href = "../index.html"> Home </a></li>
+                            <li><a href = "WhoAmI.html"> Who Am I </a></li>
+                            <li><a href = "BoardGames.html"> Board Games </a></li>
+                            <li><a href = "CardGames.html"> Card Games </a></li>
+                            <li><a href = "BicycleCardGames.html"> Bicycle Card Games </a></li>
+                            <li><a href = "NewGear.html"> Add a New Gear </a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- MAIN PORTION -->
+            <main> 
+                <div id = "newGear_topText">
+                    <p>
+                        Any game you think is missing?
+                        <br>
+                        Submit a recommendation and help add a new gear!
+                    </p>
+                </div>
+
+                <form action = "#" method = "GET">
+                    <fieldset>
+                        <legend> General Details </legend>
+
+                        <div>
+                            <label for = "form_gearName"> Name: </label>
+                            <input id = "form_gearName" name = "gearName" placeholder = "Name a Game!" required>
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearPhoto"> Photo of Game: </label>
+                            <input type = "file" id = "form_gearPhoto" name = "gearPhoto">
+                        </div>
+
+                        <br>
+
+                        <div>
+                            Game Style:
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Strategy" name = "gearGameStyle_Strategy">
+                                <label for = "form_gearGameStyle_Strategy"> Strategy </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Luck" name = "gearGameStyle_Luck">
+                                <label for = "form_gearGameStyle_Luck"> Luck </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Skill" name = "gearGameStyle_Skill">
+                                <label for = "form_gearGameStyle_Skill"> Skill </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Dexterity" name = "gearGameStyle_Dexterity">
+                                <label for = "form_gearGameStyle_Dexterity"> Dexterity </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Converse" name = "gearGameStyle_Converse">
+                                <label for = "form_gearGameStyle_Converse"> Converse </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Knowledge" name = "gearGameStyle_Knowledge">
+                                <label for = "form_gearGameStyle_Knowledge"> Knowledge </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Humor" name = "gearGameStyle_Humor">
+                                <label for = "form_gearGameStyle_Humor"> Humor </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Speed" name = "gearGameStyle_Speed">
+                                <label for = "form_gearGameStyle_Speed"> Speed </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Focus" name = "gearGameStyle_Focus">
+                                <label for = "form_gearGameStyle_Focus"> Focus </label>
+                            </div>
+                            <div>
+                                <input type = "checkbox" id = "form_gearGameStyle_Physical" name = "gearGameStyle_Physical">
+                                <label for = "form_gearGameStyle_Physical"> Physical </label>
+                            </div>
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearGameType"> Type of Game: </label>
+                            <div>
+                                <input type = "radio" id = "form_gearGameType" name = "form_gearGameType" value = "gearGameType_Board">
+                                <label> Board </label>
+                            </div>
+                            <div>
+                                <input type = "radio" id = "form_gearGameType" name = "form_gearGameType" value = "gearGameType_Card">
+                                <label> Card </label>
+                            </div>
+                            <div>
+                                <input type = "radio" id = "form_gearGameType" name = "form_gearGameType" value = "gearGameType_BicycleCard">
+                                <label> Bicycle Card </label>
+                            </div>
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearLength"> Length of Game: </label>
+                            <input type = "number" id = "form_gearLength" name = "gearLength" min = "1" placeholder = "In Minutes">
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearPeople"> Reccommended Number of People: </label>
+                            <input type = "number" id = "form_gearPeople" name = "gearPeople" min = "1" placeholder = "XX mins">
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearOverview"> Game Overview: </label>
+                            <textarea id = "form_gearOverview" name = "gearOverview" required> </textarea>
+                        </div>
+                    </fieldset>
+
+                    <br>
+
+                    <fieldset>
+                        <legend> Extra Details </legend>
+
+                        <div>
+                            <label for = "form_gearCreation"> Date of Creation/Publish: </label>
+                            <input type = "date" id = "form_gearCreation" name = "gearCreation">
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearComplexity"> Game Complexity: </label>
+                            <label> Easy </label>
+                            <input type = "range" id = "form_gearComplexity" name = "gearComplexity">
+                            <lable> Complicated </label>
+                        </div>
+
+                        <br>
+
+                        <div>
+                            <label for = "form_gearAltNames"> Any Alternative Names: </label>
+                            <input id = "form_gearAltNames" name = "gearAltNames">
+                        </div>
+                    </fieldset>
+
+                    <div id = "form_gearButtons">
+                        <input type = "submit" value = "Submit">
+                        <input type = "reset" value = "Reset">
+                    </div>
+                </form>
+            </main> 
+
+            <!-- CONSISTENT FOOTER BAR -->
+            <footer>
+                <p> &copy; Arianna Austin</p>
+                <p><a class = "footer_GOT" href = "../html/CardGames.html#gameOFweek"> Game of the Week: Cards Against Humanity </a></p>
+                <img src = "../images/gear_icon.png" alt = "Gearing Up">
+            </footer>
+        </div>
+    </body>
+</html>

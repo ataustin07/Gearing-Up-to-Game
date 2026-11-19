@@ -1,0 +1,31 @@
+/* FORMATTING LEADING TEXT */
+#newGear_topText {
+    text-align: center;
+    font-size: 400%;
+    font-weight: bolder;
+    color: rgb(156,66,57);
+}
+
+/* FORMATTING FORM */
+form {
+    justify-items: center;
+    overflow: auto;
+    border: 5px solid rgb(61,24,42);
+    color: rgb(226,204,121);
+    font-weight: bold;
+    font-size: 250%;
+    border-radius: 5%;
+    margin-bottom: 100px;
+}
+
+fieldset {
+    width: 80%;
+    border: 3px solid rgb(156,66,57);
+    margin-top: 10px;
+    border-radius: 3%;
+}
+
+#form_gearButtons {
+    margin-bottom: 50px;
+    text-align: center;
+}
