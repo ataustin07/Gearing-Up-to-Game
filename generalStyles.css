@@ -1,0 +1,207 @@
+body {
+    margin: 0;
+    background-color: rgb(226, 204, 121);
+}
+
+.container {
+    font-family: National Park, Georgia, 'Times New Roman', Times, serif;
+    position: relative;
+    margin-top: 165px;
+    overflow: auto;
+}
+
+/* NAV BAR */
+
+/* STYLE + FORMATTING */
+nav, .nav_list {
+    display: flex;
+}
+
+nav {
+    background-color: rgb(61, 24, 42);
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    top: 0;
+    align-items: center;
+}
+
+.nav_siteLogo {
+    text-align: center;
+    color: rgb(156, 66, 57);
+    margin: 0;
+}
+
+.nav_siteLogo p {
+    margin: 0;
+}
+
+.nav_list {
+    justify-content:space-evenly;
+    flex: 1;
+    list-style-type: none;
+    margin: 2%;
+}
+
+nav a {
+    color: rgb(156, 66, 57);
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+a:link {
+    text-decoration: none;
+}
+
+a:hover, .nav_siteLogo:hover {
+    color: rgb(187, 195, 144);
+    animation: navLink_anime 2s infinite;
+}
+
+@keyframes navLink_anime {
+    0% {
+        font-weight: 600;
+    }
+
+    50% {
+        font-weight: 800;
+    }
+
+    100% {
+        font-weight: 600;
+    }
+}
+
+/* ANIMATING SITE LOGO */
+
+nav img {
+    height: 88px;
+    animation: navImg_anime 6s infinite;
+}
+
+@keyframes navImg_anime {
+    0% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(90deg);
+    }
+
+    50% {
+        transform: rotate(180deg);
+    }
+
+    75% {
+        transform: rotate(270deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* STACKED MENU STYLING */
+
+.nav_menuTitle {
+    color: rgb(156, 66, 57);
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.nav_menuTitle {
+    align-items: center;
+}
+
+.nav_menuTitle {
+    margin: 0;
+    font-weight: bolder;
+}
+
+.nav_menu:hover .nav_menuList {
+    display: block;
+    margin-top: 200px;
+    float: left;
+}
+
+.nav_menuList {
+    border: 1px solid black;
+    border-radius: 8%;
+    background-color: rgb(187, 195, 144);
+    padding: 4px;
+    list-style-type: none;
+}
+
+.nav_menuList li:first-of-type {
+    border-top: none;
+}
+
+.nav_menuList a:hover {
+    color: rgb(61, 24, 42);
+}
+
+.nav_menuList li {
+    border-top: 2px solid rgb(31, 74, 83);
+}
+
+/* RESPONSOVE WEB PAGE */
+
+@media (min-width: 1951px) {
+    .nav_menu {
+        display: none;
+    }
+
+}
+
+@media (max-width: 1950px) {
+    .nav_menu {
+        display: block;
+        position: absolute;
+        right: 30px;
+    }
+
+    .nav_menuList, .nav_list {
+        display: none;
+    }
+}
+
+/* MAIN */
+main {
+    background-color: rgb(31, 74, 83);
+    padding: 1%;
+    margin: 0 1%;
+}
+
+/* FOOTER STYLE */
+footer {
+    background-color: rgb(61, 24, 42);
+    display: flex;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: rgb(156, 66, 57);
+}
+
+footer img {
+    height: 40px;
+}
+
+.footer_GOT:link, .footer_GOT:visited {
+    color: rgb(156, 66, 57);
+    font-weight: bolder;
+}
+
+.footer_GOT:hover {
+    color: rgb(187, 195, 144);
+}
+
+@media (max-width: 601px) {
+    .footer_GOT {
+        display: none;
+    }
+}
