@@ -40,6 +40,7 @@ nav {
     justify-content:space-evenly;
     flex: 1;
     list-style-type: none;
+    margin: 2%;
 }
 
 nav a {
@@ -145,14 +146,14 @@ nav img {
 
 /* RESPONSOVE WEB PAGE */
 
-@media (min-width: 1451px) {
+@media (min-width: 1951px) {
     .nav_menu {
         display: none;
     }
 
 }
 
-@media (max-width: 1450px) {
+@media (max-width: 1950px) {
     .nav_menu {
         display: block;
         position: absolute;
