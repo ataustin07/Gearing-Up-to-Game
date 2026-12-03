@@ -1,13 +1,20 @@
-/* POSITIONING AND STYLING MAIN GRID */
-main {
-    padding: 8%;
+/* STYLING INFO HEADER */
+.mainGames_Instruct {
+    font-size: 125%;
+    text-align: center;
+    margin-top: 0;
+    padding-top: 10px;
+    color: rgb(187, 195, 144);
 }
+
+/* POSITIONING AND STYLING MAIN GRID */
 
 .mainGames_grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     row-gap: 220px;
     column-gap: 5%;
+    padding: 5%;
 }
 
 .mainGames_photo img {
