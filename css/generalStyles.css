@@ -5,9 +5,6 @@ body {
 
 .container {
     font-family: National Park, Georgia, 'Times New Roman', Times, serif;
-    position: relative;
-    margin-top: 165px;
-    overflow: auto;
 }
 
 /* NAV BAR */
@@ -15,14 +12,15 @@ body {
 /* STYLE + FORMATTING */
 nav, .nav_list {
     display: flex;
+    align-items: center;
 }
 
-nav {
+header {
     background-color: rgb(61, 24, 42);
-    position: fixed;
+    position: sticky;
+    top: 0;
     z-index: 100;
     width: 100%;
-    top: 0;
     align-items: center;
 }
 
@@ -106,22 +104,8 @@ nav img {
 .nav_menuTitle {
     color: rgb(156, 66, 57);
     font-weight: bolder;
-    font-size: 30px;
-}
-
-.nav_menuTitle {
-    align-items: center;
-}
-
-.nav_menuTitle {
-    margin: 0;
-    font-weight: bolder;
-}
-
-.nav_menu:hover .nav_menuList {
-    display: block;
-    margin-top: 200px;
-    float: left;
+    font-size: 200%;
+    margin-right: 55px;
 }
 
 .nav_menuList {
@@ -130,6 +114,7 @@ nav img {
     background-color: rgb(187, 195, 144);
     padding: 4px;
     list-style-type: none;
+    margin-top: 45%;
 }
 
 .nav_menuList li:first-of-type {
@@ -144,16 +129,31 @@ nav img {
     border-top: 2px solid rgb(31, 74, 83);
 }
 
-/* RESPONSOVE WEB PAGE */
+.nav_menu:hover .nav_menuList {
+    display: block;
+    animation: nav_menuList_anime 1s forwards;
+}
 
-@media (min-width: 1951px) {
+@keyframes nav_menuList_anime {
+    from {
+        scale: 80%;
+    }
+
+    to {
+        scale: 100%;
+    }
+}
+
+/* RESPONSIVE NAV MENU */
+
+@media (min-width: 1851px) {
     .nav_menu {
         display: none;
     }
 
 }
 
-@media (max-width: 1950px) {
+@media (max-width: 1850px) {
     .nav_menu {
         display: block;
         position: absolute;
@@ -168,7 +168,6 @@ nav img {
 /* MAIN */
 main {
     background-color: rgb(31, 74, 83);
-    padding: 1%;
     margin: 0 1%;
 }
 
