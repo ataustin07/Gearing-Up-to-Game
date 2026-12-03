@@ -1,9 +1,14 @@
+main {
+    padding: 3%;
+}
+
 /* FORMATTING LEADING TEXT */
-#newGear_topText {
+.newGear_topText p {
     text-align: center;
     font-size: 400%;
     font-weight: bolder;
     color: rgb(156,66,57);
+    margin-top: 0;
 }
 
 /* FORMATTING FORM */
