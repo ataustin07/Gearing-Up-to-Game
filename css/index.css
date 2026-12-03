@@ -1,5 +1,5 @@
 .container {
-    margin-top: 90px;
+    margin-top: 45px;
 }
 
 /* FORMATTING SITE LAYOUT */
@@ -12,6 +12,12 @@
     border-bottom: 5px solid rgb(187, 195, 144);
 }
 
+.index_explore {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+}
+
 .index_siteTitle_dscr {
     font-size: 40%;
     display: flex;
@@ -22,14 +28,66 @@
     border: 5px solid rgb(156, 66, 57);
     border-bottom-left-radius: 5%;
     border-bottom-right-radius: 5%;
-    border-top: none;
+}
+
+
+/* FORMATTING + ANIMATING EXPLORE LINKS */
+
+.index_exploreLinks {
+    display: grid;
+    grid-template-columns: repeat(3, 28%);
+    column-gap: 145px;
+    padding: 2%;
+    justify-content: center;
+}
+
+.index_exploreLinks p {
+    margin-top: 0;
+    font-size: 75%;
+}
+
+.index_exploreLabel {
+    margin: 0;
+}
+
+.index_exploreLinks img {
+    border: 5px solid rgb(156, 66, 57);
+    border-radius: 5%;
+    width: 100%;
+}
+
+.index_exploreLinks a {
+    color: rgb(156, 66, 57);
+}
+
+.index_exploreLinks a:hover {
+    color: rgb(187, 195, 144);
+}
+
+.index_exploreLinks img:hover {
+    border: 5px solid rgb(187, 195, 144);
+    animation: index_exploreLinks_anime 2s infinite;
+}
+
+@keyframes index_exploreLinks_anime {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
 }
 
 /* FORMATTING + ANIMATING GOT HEADER */
 .index_GOT_intro p {
-    font-size: 250%;
+    font-size: 350%;
     font-weight: bold;
-    margin-top: 0;
+    margin: 0;
 }
 
 .index_GOT_intro_name {
