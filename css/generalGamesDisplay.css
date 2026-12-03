@@ -1,13 +1,13 @@
 /* STYLING INFO HEADER */
 .mainGames_Instruct {
-    font-size: 125%;
+    font-size: 135%;
     text-align: center;
     margin-top: 0;
     padding-top: 10px;
     color: rgb(187, 195, 144);
 }
 
-/* POSITIONING AND STYLING MAIN GRID */
+/* POSITIONING AND STYLING GRID */
 
 .mainGames_grid {
     display: grid;
@@ -15,10 +15,24 @@
     row-gap: 220px;
     column-gap: 5%;
     padding: 5%;
+    align-items: flex-end;
+}
+
+.generalGames_preview {
+    position: relative;
 }
 
 .mainGames_photo img {
-    width: 100%;
+    width: 90%;
+    padding: 5%;
+}
+
+.gridBorder {
+    border: 3px solid rgb(187, 195, 144);
+    border-radius: 5%;
+    height: 100%;
+    box-shadow: 8px 6px 5px;
+    background-color: rgb(31, 74, 83);
 }
 
 /* STYLING DESCTIPTION TABLE */
@@ -38,11 +52,12 @@ caption {
 
 th {
     color: rgb(187, 195, 144);
-    font-size: 125%;
+    font-size: 115%;
 }
 
 td {
     color: rgb(226, 204, 121);
+    font-size: 120%;
 }
 
 .general_dscrTb_details {
@@ -55,10 +70,6 @@ td {
 
 .general_dscrTb_genDt {
     width: 40%;
-}
-
-.generalGames_preview {
-    position: relative;
 }
 
 /* ANIMATING AND REVELATING DESCRIPTION TABLE */
