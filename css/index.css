@@ -4,12 +4,18 @@
 
 /* FORMATTING SITE LAYOUT */
 .index_siteTitle {
-    text-align: left;
+    text-align: center;
     font-size: 550%;
     font-weight: bolder;
     color: rgb(156,66,57);
     margin: 0;
     border-bottom: 5px solid rgb(187, 195, 144);
+}
+
+.index_siteTitle_dscr {
+    font-size: 40%;
+    display: flex;
+    justify-content: center;
 }
 
 .index_GOTbox {
@@ -26,7 +32,7 @@
     margin-top: 0;
 }
 
-.index_GOT_intro_name, a {
+.index_GOT_intro_name {
     color: rgb(226, 204, 121);
     text-align: center;
 }
