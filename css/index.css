@@ -1,11 +1,7 @@
 /* FORMATTING SITE LAYOUT */
-header {
-    position: fixed;
-}
-
 main {
     padding: 5%;
-    margin-top: 2%;
+    padding-top: 2%;
 }
 
 .index_siteTitle {
