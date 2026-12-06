@@ -13,11 +13,32 @@ main a:hover {
     color: rgb(187, 195, 144);
 }
 
-/* PAGE LAYOUT */
-.whoAmi_grid {
-    display: grid;
-    grid-template-columns: 1fr 4fr;
-    place-items: center;
+/*RESPONSIVE PAGE LAYOUT + NAV LINKS*/
+@media (min-width: 1501px) {
+    .whoAmi_grid {
+        display: grid;
+        grid-template-columns: 1fr 4fr;
+        place-items: center;
+    }
+
+    .whoAMi_navLinks {
+        display: grid;
+        grid-template-rows: repeat(3, 33%);
+        margin-right: 15%;
+    }
+}
+
+@media (max-width: 1500px) {
+    .whoAmi_grid {
+        display: grid;
+        grid-template-rows: 1fr;
+        place-items: center;
+    }
+
+    .whoAMi_navLinks {
+        display: grid;
+        grid-template-columns: repeat(3, 33%);
+    }
 }
 
 /* STYLING MAIN TALK */
@@ -26,13 +47,14 @@ main a:hover {
     width: 82%;
 }
 
-/* FORMATTING + ANIMATING BOTTOM NAV LINKS */
-.whoAMi_navLinks {
-    display: grid;
-    grid-template-rows: repeat(3, 32%);
-    margin-right: 15%;
+/* RESPONSIVE MAIN TALK */
+@media (max-width: 775px) {
+    .whoAmi_talk {
+        font-size: 200%;
+    }
 }
 
+/* FORMATTING + ANIMATING BOTTOM NAV LINKS */
 .whoAMi_navLinks p {
     font-size: 190%;
     margin-top: 0;
