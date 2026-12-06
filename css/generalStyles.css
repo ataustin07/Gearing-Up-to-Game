@@ -101,7 +101,7 @@ nav img {
 
 /* STACKED MENU STYLING */
 
-.nav_menuTitle {
+.nav_menuTitle, .nav_menuTitle_icon {
     color: rgb(156, 66, 57);
     font-weight: bolder;
     font-size: 200%;
@@ -129,7 +129,7 @@ nav img {
     border-top: 2px solid rgb(31, 74, 83);
 }
 
-.nav_menu:hover .nav_menuList {
+.nav_menu:hover .nav_menuList, .nav_menuTitle_icon:hover .nav_menuList {
     display: block;
     animation: nav_menuList_anime 1s forwards;
 }
@@ -144,7 +144,7 @@ nav img {
     }
 }
 
-/* RESPONSIVE NAV MENU */
+/* RESPONSIVE NAV */
 
 @media (min-width: 1851px) {
     .nav_menu {
@@ -162,6 +162,22 @@ nav img {
 
     .nav_menuList, .nav_list {
         display: none;
+    }
+}
+
+@media (min-width: 751px) {
+    .nav_menuTitle_icon {
+        display: none;
+    }
+}
+
+@media (max-width: 750px) {
+    .nav_menuTitle {
+        display: none;
+    }
+
+    .nav_menuTitle_icon {
+        display: block;
     }
 }
 
