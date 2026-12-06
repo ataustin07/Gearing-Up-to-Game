@@ -11,6 +11,13 @@ main {
     margin-top: 0;
 }
 
+/* RESPONSIVE LEADING TEXT */
+@media (max-width: 925px) {
+    .newGear_topText {
+        font-size: 70%;
+    }
+}
+
 /* FORMATTING FORM */
 form {
     justify-items: center;
@@ -33,4 +40,11 @@ fieldset {
 #form_gearButtons {
     margin-bottom: 50px;
     text-align: center;
+}
+
+/* RESPONSIVE FORM */
+@media (max-width: 900px) {
+    form {
+        font-size: 100%;
+    }
 }
