@@ -77,6 +77,13 @@ main {
     }
 }
 
+/* RESPONSIVE EXLPLORE LINKS */
+@media (max-width: 1050px) {
+    .index_exploreLinks {
+        grid-template-columns: 70%;
+    }
+}
+
 /* FORMATTING + ANIMATING GOT HEADER */
 .index_GOT_intro p {
     font-size: 350%;
@@ -108,16 +115,36 @@ main {
 }
 
 /* STYLING OPINOIN BOX */
-.index_GOT_opinionBox img {
-    float: left;
-    width: 50%;
+.index_GOT_opinionBox {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
     margin: 2%;
+    column-gap: 3%;
 }
 
-.index_GOT_opinion {
+.index_GOT_opinionBox img {
+    width: 100%;
+}
+
+.index_GOT_opinionText {
     text-indent: 1.1em;
     font-size: 1.8vw;
 }
+
+/* RESPONSIVE OPINOIN PIECE */
+@media (max-width: 1200px) {
+    .index_GOT_opinionBox {
+        grid-template-columns: 1fr;
+    }
+
+    .index_GOT_opinionText {
+        font-size: 170%;
+        text-align: center;
+        font-weight: bolder;
+    }
+}
+
 
 /* FORMATTING DESCRIPTION TABLE */
 table {
@@ -131,8 +158,18 @@ table {
     width: 30%
 }
 
+
+/* RESPONSIVE DESCRIPTION TABLE */
 @media (max-width: 1300px) {
     table {
         font-size: 120%;
+    }
+}
+
+@media (max-width: 775px) {
+    table {
+        width: 60%;
+        font-size: 90%;
+        margin-bottom: 10%;
     }
 }
