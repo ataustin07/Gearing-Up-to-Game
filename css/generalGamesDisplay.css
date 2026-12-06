@@ -33,6 +33,7 @@
     height: 100%;
     box-shadow: 8px 6px 5px;
     background-color: rgb(31, 74, 83);
+    background-image: linear-gradient(to left, rgb(31, 74, 83) , rgb(62, 90, 95));
 }
 
 /* STYLING DESCTIPTION TABLE */
@@ -72,7 +73,7 @@ td {
     width: 40%;
 }
 
-/* ANIMATING AND REVELATING DESCRIPTION TABLE */
+/* ANIMATING AND REVEALING DESCRIPTION TABLE */
 .generalGames_preview:hover .mainGames_photo {
     animation: mainGames_photo_anime 3s forwards;
 }
@@ -105,19 +106,27 @@ td {
     }
 
     100% {
-        transform: translate(0, -250px);
+        transform: translate(0, -108%);
     }
 }
 
-/* MAKING PAGE WEB RESPONSIVE */
+/* MAKING GRID + ELEMENTS RESPONSIVE*/
 @media (max-width: 1600px) {
     .mainGames_grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
+}
 
-    table {
-        position: relative;
+@media (max-width: 1000px) {
+    .mainGames_grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        margin-bottom: 11%;
+    }
+
+    .generalGames_descriptionTable {
+        font-size: 83%;
     }
 }
 
@@ -128,6 +137,10 @@ td {
     font-weight: bolder;
     color: rgb(187, 195, 144);
     animation: bicCardGame_title_anime 2s infinite;
+}
+
+.generalGames_preview:hover .bicCardGame_title {
+    color: rgb(31, 74, 83);
 }
 
 @keyframes bicCardGame_title_anime {
